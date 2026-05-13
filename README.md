@@ -55,10 +55,10 @@
 
 ## 📸 Screenshots
 <div align="center">
-  <img src="https://via.placeholder.com/250x500.png?text=App+Screenshot+1" alt="App UI" width="24%">
-  <img src="https://via.placeholder.com/250x500.png?text=App+Screenshot+2" alt="App UI" width="24%">
-  <img src="https://via.placeholder.com/250x500.png?text=App+Screenshot+3" alt="App UI" width="24%">
-  <img src="https://via.placeholder.com/250x500.png?text=App+Screenshot+4" alt="App UI" width="24%">
+  <img src="https://./assets/image/1.png" alt="App UI" width="24%">
+  <img src="./assets/image/2.png" alt="App UI" width="24%">
+  <img src="./assets/image/3.png" alt="App UI" width="24%">
+  <img src="./assets/image/4.png" alt="App UI" width="24%">
   <p><i>(Replace placeholder links with your actual app screenshots)</i></p>
 </div>
 
