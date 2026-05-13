@@ -19,7 +19,7 @@
 **VibeStream** is a high-end, feature-rich music streaming and local playback application. It provides crystal clear, lossless audio directly from the YouTube engine without any annoying ads. Coupled with a sleek, fully responsive web landing page, VibeStream is designed to be your perfect music companion.
 
 ### 🌐 Live Landing Page
-> **[Checkout the VibeStream Website Here](https://stackbyujjwal.com)** *(Replace with your actual hosted link)*
+> **[Checkout the VibeStream Website Here](https://stackbyujjwal.github.io/VibeStream/))** *(Replace with your actual hosted link)*
 
 ---
 
