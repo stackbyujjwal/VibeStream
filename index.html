@@ -2,311 +2,302 @@
 <html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>VibeStream | Official Website</title>
-    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>VibeStream | Premium Music Player</title>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
-
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] },
-                    colors: {
-                        darkBg: '#0F172A', 
-                        cardBg: '#1E293B',
-                        accentBlue: '#38BDF8',
-                        accentPurple: '#A855F7',
-                    }
+                    colors: { darkBg: '#0F172A', accentBlue: '#38BDF8', accentPurple: '#A855F7' }
                 }
             }
         }
     </script>
 </head>
-<body class="font-sans antialiased">
+<body class="font-sans antialiased overflow-x-hidden text-slate-200">
 
-   <nav class="fixed w-full z-50 glass py-4 px-6 md:px-12 flex justify-between items-center">
-        <div class="text-2xl font-extrabold tracking-tighter flex items-center gap-3">
-            <div class="w-10 h-10 rounded-xl overflow-hidden shadow-[0_0_15px_rgba(56,189,248,0.3)] border border-white/20 bg-white/5 flex items-center justify-center">
-                <img src="./assets/image/logo.png" alt="VibeStream Logo" class="w-full h-full object-cover">
+    <nav class="fixed w-full z-50 glass py-3 px-4 md:px-12 flex justify-between items-center shadow-lg">
+        <div class="text-xl font-extrabold tracking-tighter flex items-center gap-2">
+            <div class="w-8 h-8 md:w-10 md:h-10 rounded-lg overflow-hidden border border-white/20 bg-white/5 flex items-center justify-center shadow-[0_0_10px_rgba(56,189,248,0.3)]">
+                <img src="./assets/image/logo.png" alt="Logo" class="w-full h-full object-cover">
             </div>
             VibeStream
         </div>
-        
         <div class="hidden md:flex gap-8 text-sm font-semibold text-slate-300">
             <a href="#home" class="hover:text-accentBlue transition">Home</a>
             <a href="#features" class="hover:text-accentBlue transition">Features</a>
-            <a href="#versions" class="hover:text-accentBlue transition">Versions</a>
-            <a href="#developer" class="hover:text-accentBlue transition">Developer</a>
-            <button onclick="openModal('privacyModal')" class="hover:text-accentBlue transition">Privacy</button>
+            <a href="privacy.html" target="_blank" class="hover:text-accentBlue transition">Privacy Policy</a>
         </div>
-        <a href="#versions" class="bg-white text-darkBg px-5 py-2 rounded-full font-bold text-sm hover:bg-accentBlue hover:text-white transition shadow-lg">Download Now</a>
+        <a href="#versions" class="bg-white text-darkBg px-5 py-2 rounded-full font-bold text-xs md:text-sm hover:bg-accentBlue hover:text-white transition shadow-lg">Get App</a>
     </nav>
 
-    <section id="home" class="min-h-screen flex flex-col justify-center items-center text-center px-6 pt-20">
-        <div class="animate-bounce mb-4 px-4 py-1 rounded-full border border-accentBlue/30 bg-accentBlue/10 text-accentBlue text-xs font-bold uppercase tracking-widest">
-            Update v1.0.1 is Available
+    <section id="home" class="min-h-[90vh] flex flex-col justify-center items-center text-center px-4 pt-24 pb-12">
+        <div class="animate-bounce mb-4 px-4 py-1.5 rounded-full border border-accentBlue/30 bg-accentBlue/10 text-accentBlue text-[10px] md:text-xs font-bold uppercase tracking-widest shadow-[0_0_15px_rgba(56,189,248,0.2)]">
+            🌟 Biggest Update v1.0.2 is Now Live
         </div>
-        <h1 class="text-5xl md:text-8xl font-extrabold mb-6 tracking-tight leading-none">
-           Music Jo Aapki <br> <span class="gradient-text">Soul Ko Touch Kare</span>
+        <h1 class="text-4xl md:text-7xl font-extrabold mb-6 tracking-tight leading-tight">
+            Music Jo Aapki <br> <span class="gradient-text">Soul Ko Touch Kare</span>
         </h1>
-        <p class="text-lg md:text-xl text-slate-400 max-w-2xl mb-10 leading-relaxed">
-            VibeStream is a high-end music player providing ad-free lossless audio and smart management. Your favorite tracks, everywhere with you.
+        <p class="text-sm md:text-lg text-slate-400 max-w-3xl mb-10 leading-relaxed px-2">
+            VibeStream is not just a music player; it's a complete, high-end audio ecosystem. Enjoy an absolutely ad-free, lossless music streaming experience. Whether you are online or offline, your favorite tracks are always with you, managed smartly by our advanced AI engine. No interruptions, just pure music.
         </p>
-        <div class="flex flex-wrap justify-center gap-4">
-            <button onclick="openModal('v101')" class="bg-gradient-to-r from-accentBlue to-accentPurple px-8 py-4 rounded-2xl font-bold shadow-2xl hover:scale-105 transition-transform flex items-center gap-3 text-white">
-                <i class="fa-solid fa-download"></i> Latest APK v1.0.1
+        <div class="flex flex-col w-full sm:w-auto sm:flex-row justify-center gap-4 px-4 sm:px-0">
+            <button onclick="openModal('v102')" class="w-full sm:w-auto bg-gradient-to-r from-accentBlue to-accentPurple px-8 py-4 rounded-2xl font-bold shadow-[0_10px_30px_rgba(168,85,247,0.3)] hover:scale-105 transition-transform flex justify-center items-center gap-3 text-white text-sm md:text-base">
+                <i class="fa-solid fa-cloud-arrow-down text-xl"></i> Download Latest v1.0.2
             </button>
-            <a href="#features" class="glass px-8 py-4 rounded-2xl font-bold hover:bg-white/10 transition">View Features</a>
+            <a href="privacy.html" target="_blank" class="w-full sm:w-auto glass px-8 py-4 rounded-2xl font-bold hover:bg-white/10 transition flex justify-center items-center gap-2 text-sm md:text-base border border-slate-600">
+                <i class="fa-solid fa-shield-check"></i> Read Privacy Policy
+            </a>
         </div>
     </section>
 
-    <section id="features" class="py-24 px-6 md:px-12 max-w-7xl mx-auto">
-        <div class="text-center mb-16">
-            <h2 class="text-3xl md:text-5xl font-extrabold mb-4 text-white">Ultimate Features</h2>
-            <p class="text-slate-400">Everything you need for a premium listening experience, packed into a sleek interface.</p>
+    <section id="features" class="py-20 px-4 md:px-12 max-w-7xl mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl md:text-5xl font-extrabold mb-4 text-white">Unmatched App Features</h2>
+            <p class="text-slate-400 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">Humne is app ko banate waqt har choti detail ka dhyan rakha hai. Niche padhiye ki VibeStream baki sabhi music apps se alag aur behtar kyu hai.</p>
         </div>
-        
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            <div class="glass p-5 rounded-2xl group hover:border-accentBlue/50 transition">
-                <div class="w-10 h-10 bg-accentBlue/20 rounded-xl flex items-center justify-center mb-4 text-accentBlue text-lg"><i class="fa-solid fa-music"></i></div>
-                <h3 class="text-base font-bold mb-2 text-white">Ad-Free Streaming</h3>
-                <p class="text-slate-400 text-xs leading-relaxed">Stream crystal-clear, high-quality audio directly from the YouTube engine without any annoying ad interruptions.</p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5" id="featuresGrid">
+            
+            <div class="glass p-6 rounded-3xl group hover:-translate-y-2 transition duration-300 border-t border-white/5">
+                <div class="w-12 h-12 bg-accentBlue/20 rounded-2xl flex items-center justify-center mb-4 text-accentBlue text-xl shadow-inner"><i class="fa-solid fa-bolt"></i></div>
+                <h3 class="text-lg font-bold mb-2 text-white">100% Ad-Free Streaming</h3>
+                <p class="text-slate-400 text-xs md:text-sm leading-relaxed">Gaana sunte waqt achanak se ad aana kitna annoying hota hai, ye hum jante hain. Isliye VibeStream aapko bilkul ad-free experience deta hai. Stream crystal-clear, high-quality audio directly from premium servers bina kisi rukawat ke.</p>
             </div>
 
-            <div class="glass p-5 rounded-2xl group hover:border-accentPurple/50 transition">
-                <div class="w-10 h-10 bg-accentPurple/20 rounded-xl flex items-center justify-center mb-4 text-accentPurple text-lg"><i class="fa-solid fa-cloud-arrow-down"></i></div>
-                <h3 class="text-base font-bold mb-2 text-white">Offline Downloads</h3>
-                <p class="text-slate-400 text-xs leading-relaxed">Save your favorite tracks directly to local storage. Enable 'Wi-Fi Only' mode to conserve mobile data while downloading.</p>
+            <div class="glass p-6 rounded-3xl group hover:-translate-y-2 transition duration-300 border-t border-white/5">
+                <div class="w-12 h-12 bg-accentPurple/20 rounded-2xl flex items-center justify-center mb-4 text-accentPurple text-xl shadow-inner"><i class="fa-solid fa-sliders"></i></div>
+                <h3 class="text-lg font-bold mb-2 text-white">Pro 5-Band Equalizer</h3>
+                <p class="text-slate-400 text-xs md:text-sm leading-relaxed">Har gaane ki vibe alag hoti hai. Humare inbuilt professional 5-band equalizer se aap bass, treble aur vocals ko apne hisab se adjust kar sakte hain. Isme 8+ pre-built genres (Pop, Rock, Classical) ka support bhi shamil hai.</p>
             </div>
 
-            <div class="glass p-5 rounded-2xl group hover:border-accentBlue/50 transition">
-                <div class="w-10 h-10 bg-accentBlue/20 rounded-xl flex items-center justify-center mb-4 text-accentBlue text-lg"><i class="fa-solid fa-sliders"></i></div>
-                <h3 class="text-base font-bold mb-2 text-white">5-Band Pro Equalizer</h3>
-                <p class="text-slate-400 text-xs leading-relaxed">Fine-tune your audio experience with a custom 5-band EQ, Bass Boost, and 8+ genre-specific presets.</p>
+            <div class="glass p-6 rounded-3xl group hover:-translate-y-2 transition duration-300 border-t border-white/5">
+                <div class="w-12 h-12 bg-accentBlue/20 rounded-2xl flex items-center justify-center mb-4 text-accentBlue text-xl shadow-inner"><i class="fa-solid fa-brain"></i></div>
+                <h3 class="text-lg font-bold mb-2 text-white">Advanced AI Interest Finder</h3>
+                <p class="text-slate-400 text-xs md:text-sm leading-relaxed">Aapko kya pasand hai, ye ab app khud samjhega. Humara smart AI algorithm aapki listening history ko deeply analyze karta hai aur aapke mood ke hisab se automatically perfect songs aur playlists suggest karta hai.</p>
             </div>
 
-            <div class="glass p-5 rounded-2xl group hover:border-accentPurple/50 transition">
-                <div class="w-10 h-10 bg-accentPurple/20 rounded-xl flex items-center justify-center mb-4 text-accentPurple text-lg"><i class="fa-solid fa-cloud"></i></div>
-                <h3 class="text-base font-bold mb-2 text-white">Cloud Sync & Backup</h3>
-                <p class="text-slate-400 text-xs leading-relaxed">Securely backup your library to Firebase via Google Sign-In, or export your playlists locally as a JSON file.</p>
+            <div class="glass p-6 rounded-3xl group hover:-translate-y-2 transition duration-300 border-t border-white/5">
+                <div class="w-12 h-12 bg-accentPurple/20 rounded-2xl flex items-center justify-center mb-4 text-accentPurple text-xl shadow-inner"><i class="fa-solid fa-cloud-arrow-down"></i></div>
+                <h3 class="text-lg font-bold mb-2 text-white">Smart Offline Downloads</h3>
+                <p class="text-slate-400 text-xs md:text-sm leading-relaxed">Internet nahi hai? Koi problem nahi. Ek click me apne favorite tracks aur poori playlists ko local storage me save karein. App me 'Wi-Fi Only' download feature bhi hai taki aapka mobile data waste na ho.</p>
             </div>
 
-            <div class="glass p-5 rounded-2xl group hover:border-accentBlue/50 transition">
-                <div class="w-10 h-10 bg-accentBlue/20 rounded-xl flex items-center justify-center mb-4 text-accentBlue text-lg"><i class="fa-solid fa-clock-rotate-left"></i></div>
-                <h3 class="text-base font-bold mb-2 text-white">Intelligent Sleep Timer</h3>
-                <p class="text-slate-400 text-xs leading-relaxed">Fall asleep to your favorite tunes. Set a custom timer and the app will automatically halt playback to save battery.</p>
+            <div class="glass p-6 rounded-3xl group hover:-translate-y-2 transition duration-300 border-t border-white/5">
+                <div class="w-12 h-12 bg-accentBlue/20 rounded-2xl flex items-center justify-center mb-4 text-accentBlue text-xl shadow-inner"><i class="fa-solid fa-cloud"></i></div>
+                <h3 class="text-lg font-bold mb-2 text-white">Secure Cloud Sync</h3>
+                <p class="text-slate-400 text-xs md:text-sm leading-relaxed">Aapka data kabhi loss nahi hoga. Google Firebase integration ke sath aap apne account se login karke apni saari playlists, liked songs aur settings ko cloud par securely backup aur restore kar sakte hain kisi bhi device par.</p>
             </div>
 
-            <div class="glass p-5 rounded-2xl group hover:border-accentPurple/50 transition">
-                <div class="w-10 h-10 bg-accentPurple/20 rounded-xl flex items-center justify-center mb-4 text-accentPurple text-lg"><i class="fa-brands fa-bluetooth-b"></i></div>
-                <h3 class="text-base font-bold mb-2 text-white">Smart BT Sync</h3>
-                <p class="text-slate-400 text-xs leading-relaxed">Enjoy flawless background playback with lock-screen integration and seamless media controls for Bluetooth earbuds.</p>
+            <div class="glass p-6 rounded-3xl group hover:-translate-y-2 transition duration-300 border-t border-white/5">
+                <div class="w-12 h-12 bg-accentPurple/20 rounded-2xl flex items-center justify-center mb-4 text-accentPurple text-xl shadow-inner"><i class="fa-solid fa-clock"></i></div>
+                <h3 class="text-lg font-bold mb-2 text-white">Intelligent Sleep Timer</h3>
+                <p class="text-slate-400 text-xs md:text-sm leading-relaxed">Raat ko music sunte hue so jana ab battery drain nahi karega. Sleep timer set karein, aur app automatically tay samay par music pause kar dega. Ye feature battery life aur aapki neend dono ko bachata hai.</p>
             </div>
 
-            <div class="glass p-5 rounded-2xl group hover:border-accentBlue/50 transition">
-                <div class="w-10 h-10 bg-accentBlue/20 rounded-xl flex items-center justify-center mb-4 text-accentBlue text-lg"><i class="fa-solid fa-list-ul"></i></div>
-                <h3 class="text-base font-bold mb-2 text-white">Dynamic Playlists</h3>
-                <p class="text-slate-400 text-xs leading-relaxed">Create unlimited custom playlists, organize tracks, and seamlessly move your favorite songs to match your mood.</p>
+            <div class="extra-feature hidden glass p-6 rounded-3xl group hover:-translate-y-2 transition duration-300 border-t border-white/5">
+                <div class="w-12 h-12 bg-accentBlue/20 rounded-2xl flex items-center justify-center mb-4 text-accentBlue text-xl shadow-inner"><i class="fa-brands fa-bluetooth-b"></i></div>
+                <h3 class="text-lg font-bold mb-2 text-white">Flawless Bluetooth Sync</h3>
+                <p class="text-slate-400 text-xs md:text-sm leading-relaxed">Apne TWS earbuds ya car stereo se direct music control karein. Play, pause, next track, aur volume controls bilkul smoothly kaam karte hain bina phone ko unlock kiye, lock-screen widget support ke sath.</p>
             </div>
 
-            <div class="glass p-5 rounded-2xl group hover:border-accentPurple/50 transition">
-                <div class="w-10 h-10 bg-accentPurple/20 rounded-xl flex items-center justify-center mb-4 text-accentPurple text-lg"><i class="fa-solid fa-folder-open"></i></div>
-                <h3 class="text-base font-bold mb-2 text-white">Local Library Support</h3>
-                <p class="text-slate-400 text-xs leading-relaxed">Automatically scan your device storage to play existing MP3 files alongside your online music seamlessly.</p>
+            <div class="extra-feature hidden glass p-6 rounded-3xl group hover:-translate-y-2 transition duration-300 border-t border-white/5">
+                <div class="w-12 h-12 bg-accentPurple/20 rounded-2xl flex items-center justify-center mb-4 text-accentPurple text-xl shadow-inner"><i class="fa-solid fa-list-check"></i></div>
+                <h3 class="text-lg font-bold mb-2 text-white">Dynamic Playlists Creation</h3>
+                <p class="text-slate-400 text-xs md:text-sm leading-relaxed">Apne har mood ke liye alag playlist banayein. Unlimited custom playlists create karne ki azaadi. Songs ko drag-and-drop karke reorder karein aur apni puri music library ko ek professional DJ ki tarah manage karein.</p>
             </div>
 
-            <div class="glass p-5 rounded-2xl group hover:border-accentBlue/50 transition">
-                <div class="w-10 h-10 bg-accentBlue/20 rounded-xl flex items-center justify-center mb-4 text-accentBlue text-lg"><i class="fa-solid fa-chart-pie"></i></div>
-                <h3 class="text-base font-bold mb-2 text-white">Listening Statistics</h3>
-                <p class="text-slate-400 text-xs leading-relaxed">Track your musical journey with an automatically generated playback history and personalized listening stats.</p>
+            <div class="extra-feature hidden glass p-6 rounded-3xl group hover:-translate-y-2 transition duration-300 border-t border-white/5">
+                <div class="w-12 h-12 bg-accentBlue/20 rounded-2xl flex items-center justify-center mb-4 text-accentBlue text-xl shadow-inner"><i class="fa-solid fa-folder-open"></i></div>
+                <h3 class="text-lg font-bold mb-2 text-white">Local Library Scanner</h3>
+                <p class="text-slate-400 text-xs md:text-sm leading-relaxed">Online music ke alawa agar aapke phone me purane MP3 gaane pade hain, to app unhe deeply scan karke ek hi jagah par dikhayega. Ab aapko online aur offline music ke liye alag alag apps rakhne ki zarurat nahi hai.</p>
             </div>
 
-            <div class="glass p-5 rounded-2xl group hover:border-accentPurple/50 transition">
-                <div class="w-10 h-10 bg-accentPurple/20 rounded-xl flex items-center justify-center mb-4 text-accentPurple text-lg"><i class="fa-solid fa-layer-group"></i></div>
-                <h3 class="text-base font-bold mb-2 text-white">Floating Mini-Player</h3>
-                <p class="text-slate-400 text-xs leading-relaxed">Browse through different screens and search for new tracks without ever interrupting your current audio playback.</p>
+            <div class="extra-feature hidden glass p-6 rounded-3xl group hover:-translate-y-2 transition duration-300 border-t border-white/5">
+                <div class="w-12 h-12 bg-accentPurple/20 rounded-2xl flex items-center justify-center mb-4 text-accentPurple text-xl shadow-inner"><i class="fa-solid fa-chart-pie"></i></div>
+                <h3 class="text-lg font-bold mb-2 text-white">Detailed Listening Stats</h3>
+                <p class="text-slate-400 text-xs md:text-sm leading-relaxed">Aapne pichle hafte kaunsa gaana sabse zyada suna? Aapka favorite artist kaun hai? VibeStream automatic stats generate karta hai jisse aap apni listening habits aur musical journey ko track kar sakte hain.</p>
             </div>
 
-            <div class="glass p-5 rounded-2xl group hover:border-accentBlue/50 transition">
-                <div class="w-10 h-10 bg-accentBlue/20 rounded-xl flex items-center justify-center mb-4 text-accentBlue text-lg"><i class="fa-solid fa-fire"></i></div>
-                <h3 class="text-base font-bold mb-2 text-white">Global Trending Hits</h3>
-                <p class="text-slate-400 text-xs leading-relaxed">Discover what's viral worldwide. Access real-time top charts and trending tracks directly from the global database.</p>
+            <div class="extra-feature hidden glass p-6 rounded-3xl group hover:-translate-y-2 transition duration-300 border-t border-white/5">
+                <div class="w-12 h-12 bg-accentBlue/20 rounded-2xl flex items-center justify-center mb-4 text-accentBlue text-xl shadow-inner"><i class="fa-solid fa-fire-flame-curved"></i></div>
+                <h3 class="text-lg font-bold mb-2 text-white">Global Trending & Top Charts</h3>
+                <p class="text-slate-400 text-xs md:text-sm leading-relaxed">Puri duniya me kya viral ho raha hai, uski khabar rakhein. Real-time update hone wale top charts aur global trending section se har roz naye aur hit gaane discover karein aur hamesha updated rahein.</p>
             </div>
 
-            <div class="glass p-5 rounded-2xl group hover:border-accentPurple/50 transition">
-                <div class="w-10 h-10 bg-accentPurple/20 rounded-xl flex items-center justify-center mb-4 text-accentPurple text-lg"><i class="fa-solid fa-circle-half-stroke"></i></div>
-                <h3 class="text-base font-bold mb-2 text-white">Adaptive Themes</h3>
-                <p class="text-slate-400 text-xs leading-relaxed">Customize your visual experience by effortlessly switching between beautifully crafted Light and Dark modes.</p>
+            <div class="extra-feature hidden glass p-6 rounded-3xl group hover:-translate-y-2 transition duration-300 border-t border-white/5">
+                <div class="w-12 h-12 bg-accentPurple/20 rounded-2xl flex items-center justify-center mb-4 text-accentPurple text-xl shadow-inner"><i class="fa-solid fa-moon"></i></div>
+                <h3 class="text-lg font-bold mb-2 text-white">Adaptive UI Themes</h3>
+                <p class="text-slate-400 text-xs md:text-sm leading-relaxed">Aankhon ko sukoon dene wala stunning design. App me premium glassmorphism effect use kiya gaya hai. Din me Light mode aur raat ko deep AMOLED Dark mode me effortlessly switch karein for best visual experience.</p>
             </div>
+        </div>
+
+        <div class="text-center mt-12">
+            <button id="seeMoreBtn" onclick="toggleFeatures()" class="bg-white/5 border border-white/10 text-slate-300 px-8 py-4 rounded-2xl font-bold hover:bg-accentBlue hover:text-white transition flex items-center justify-center gap-3 mx-auto shadow-lg">
+                <span>Explore All Hidden Features</span> <i class="fa-solid fa-chevron-down transition-transform duration-300 text-lg" id="seeMoreIcon"></i>
+            </button>
         </div>
     </section>
 
-    <section id="versions" class="py-24 px-6 bg-darkBg/50 relative">
+    <section id="versions" class="py-20 px-4 bg-darkBg/60 border-y border-white/5">
         <div class="max-w-4xl mx-auto">
-            <h2 class="text-3xl font-extrabold mb-12 text-center">App Release Timeline</h2>
+            <h2 class="text-3xl md:text-4xl font-extrabold mb-4 text-center">App Release Timeline</h2>
+            <p class="text-slate-400 text-center text-sm mb-12">Hum VibeStream ko lagatar behtar bana rahe hain. Niche humari ab tak ki journey aur updates dekhein.</p>
+            
             <div class="space-y-4">
-                <div onclick="openModal('v101')" class="glass p-6 rounded-2xl flex justify-between items-center cursor-pointer hover:bg-white/5 transition border-l-4 border-l-accentBlue">
+                <div onclick="openModal('v102')" class="glass p-5 md:p-8 rounded-3xl flex flex-col md:flex-row justify-between md:items-center gap-4 cursor-pointer hover:bg-white/5 transition border-l-[6px] border-l-accentBlue shadow-lg">
                     <div>
-                        <h4 class="text-xl font-bold">VibeStream v1.0.1</h4>
-                        <p class="text-sm text-slate-500">Released: May 2026 • 24MB</p>
+                        <div class="flex items-center gap-3 mb-1">
+                            <h4 class="text-xl md:text-2xl font-extrabold text-white">VibeStream v1.0.2</h4>
+                            <span class="bg-accentBlue/20 text-accentBlue px-3 py-1 rounded-full text-[10px] md:text-xs font-bold tracking-wider">LATEST STABLE</span>
+                        </div>
+                        <p class="text-sm md:text-base text-slate-400">Massive Update: UI redesign, AI integration, and core optimization.</p>
                     </div>
-                    <span class="bg-accentBlue/10 text-accentBlue px-3 py-1 rounded-full text-xs font-bold">LATEST</span>
+                    <button class="bg-accentBlue/10 border border-accentBlue/30 text-accentBlue px-6 py-3 rounded-xl font-bold text-sm w-full md:w-auto hover:bg-accentBlue hover:text-white transition">View Details</button>
                 </div>
-                <div onclick="openModal('v100')" class="glass p-6 rounded-2xl flex justify-between items-center cursor-pointer hover:bg-white/5 transition border-l-4 border-l-slate-600">
-                    <div>
-                        <h4 class="text-xl font-bold">VibeStream v1.0.0</h4>
 
-                        <!-- >>>>>>>>>>>>>>>>>>>>>>>>   Change App Size <<<<<<<<<<<<<<<<<<<<<<< -->
-                         
-                        <p class="text-sm text-slate-500">Released: April 2026 • 58MB</p>
+                <div onclick="openModal('v101')" class="glass p-5 md:p-8 rounded-3xl flex flex-col md:flex-row justify-between md:items-center gap-4 cursor-pointer hover:bg-white/5 transition border-l-[6px] border-l-blue-400">
+                    <div>
+                        <div class="flex items-center gap-3 mb-1">
+                            <h4 class="text-lg md:text-xl font-bold text-white">VibeStream v1.0.1</h4>
+                            <span class="bg-slate-700/50 text-slate-300 px-3 py-1 rounded-full text-[10px] font-bold">PREVIOUS</span>
+                        </div>
+                        <p class="text-sm md:text-base text-slate-400">Bug Fixes: Solved Bluetooth and playback crashing issues.</p>
                     </div>
-                    <span class="text-slate-500 text-xs font-bold italic">Old Version</span>
+                    <i class="fa-solid fa-clock-rotate-left text-2xl text-slate-600 hidden md:block pr-4"></i>
+                </div>
+
+                <div onclick="openModal('v100')" class="glass p-5 md:p-8 rounded-3xl flex flex-col md:flex-row justify-between md:items-center gap-4 cursor-pointer hover:bg-white/5 transition border-l-[6px] border-l-slate-600 opacity-80">
+                    <div>
+                        <div class="flex items-center gap-3 mb-1">
+                            <h4 class="text-lg md:text-xl font-bold text-slate-300">VibeStream v1.0.0</h4>
+                            <span class="bg-red-500/10 text-red-400 px-3 py-1 rounded-full text-[10px] font-bold">LEGACY</span>
+                        </div>
+                        <p class="text-sm md:text-base text-slate-500">The Genesis: The very first initial release that started the journey.</p>
+                    </div>
+                    <i class="fa-solid fa-box-archive text-2xl text-slate-700 hidden md:block pr-4"></i>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="developer" class="py-24 px-6">
-        <div class="max-w-5xl mx-auto glass p-10 md:p-16 rounded-[40px] flex flex-col md:flex-row items-center gap-12 border-accentBlue/20">
-            <div class="shrink-0 relative">
-                <div class="absolute inset-0 bg-accentBlue rounded-full blur-2xl opacity-20"></div>
-                <img src="./assets/image/ujjwal.jpg" alt="Ujjwal Sharma" class="relative w-44 h-44 rounded-full border-4 border-accentBlue p-1 object-cover">
+    <section id="developer" class="py-24 px-4 relative overflow-hidden">
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-lg h-full bg-accentBlue rounded-full blur-[120px] opacity-10 pointer-events-none"></div>
+
+        <div class="max-w-5xl mx-auto glass p-8 md:p-16 rounded-[40px] flex flex-col lg:flex-row items-center gap-10 lg:gap-16 border border-accentBlue/20 shadow-2xl relative z-10">
+            <div class="shrink-0 relative group">
+                <div class="absolute inset-0 bg-gradient-to-tr from-accentBlue to-accentPurple rounded-full blur-xl opacity-40 group-hover:opacity-70 transition duration-500"></div>
+                <img src="./assets/image/ujjwal.jpg" alt="Ujjwal Sharma" class="relative w-40 h-40 md:w-56 md:h-56 rounded-full border-4 border-slate-800 p-1 object-cover shadow-2xl">
             </div>
-            <div class="text-center md:text-left">
-                <p class="text-accentBlue font-bold tracking-widest text-sm mb-2 uppercase">Lead Developer</p>
-                <h2 class="text-4xl font-extrabold mb-4">Ujjwal Sharma <span class="text-slate-500 text-lg font-normal">(@StackByUjjwal)</span></h2>
-                <p class="text-slate-400 text-lg leading-relaxed mb-8">
-                    I am a Full-Stack Developer on a mission to build simple yet powerful applications. VibeStream is my dream project designed to revolutionize the music listening experience.
+            
+            <div class="text-center lg:text-left">
+                <div class="inline-block px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-accentBlue font-bold tracking-widest text-[10px] md:text-xs mb-4 uppercase">
+                    Founder & Lead Developer
+                </div>
+                <h2 class="text-3xl md:text-5xl font-extrabold mb-2 text-white">Ujjwal Sharma</h2>
+                <a href="https://instagram.com/StackByUjjwal" target="_blank" class="text-accentPurple text-sm md:text-lg font-medium hover:underline mb-6 block">@StackByUjjwal</a>
+                
+                <p class="text-slate-400 text-sm md:text-base leading-relaxed mb-4 text-justify lg:text-left">
+                    Hello! I am a passionate Full-Stack Developer aur mera vision hai technology ke through logo ki daily life ko aasan aur premium banana. Main backend systems se lekar frontend UI/UX dono me specialized hu. 
                 </p>
-                <div class="flex justify-center md:justify-start gap-4">
-                    <a href="https://github.com/StackByUjjwal" target="_blank" class="w-12 h-12 glass rounded-2xl flex items-center justify-center hover:bg-accentBlue transition text-xl text-white"><i class="fa-brands fa-github"></i></a>
-                    <a href="https://linkedin.com" target="_blank" class="w-12 h-12 glass rounded-2xl flex items-center justify-center hover:bg-accentBlue transition text-xl text-white"><i class="fa-brands fa-linkedin"></i></a>
-                    <a href="https://instagram.com/StackByUjjwal" target="_blank" class="w-12 h-12 glass rounded-2xl flex items-center justify-center hover:bg-accentBlue transition text-xl text-white"><i class="fa-brands fa-instagram"></i></a>
+                <p class="text-slate-400 text-sm md:text-base leading-relaxed mb-8 text-justify lg:text-left">
+                    Maine VibeStream ko isliye develop kiya kyunki main baaki music apps me aane wale annoying ads aur unnecessary subscription fees se pareshan tha. Mera maqsad ek aisi app banana tha jo na sirf dikhne me 'Premium' ho, balki uski functionality aur user privacy bhi top-notch ho. Ye project meri coding journey ka ek bohot bada milestone hai.
+                </p>
+                
+                <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Connect With Me:</h4>
+                <div class="flex flex-wrap justify-center lg:justify-start gap-3 md:gap-4">
+                    <a href="https://linktr.ee/stackbyujjwal" target="_blank" class="social-btn group" title="Linktree"><i class="fa-solid fa-link group-hover:scale-110 transition-transform"></i></a>
+                    <a href="https://www.linkedin.com/in/stackbyujjwal" target="_blank" class="social-btn group" title="LinkedIn"><i class="fa-brands fa-linkedin-in group-hover:scale-110 transition-transform"></i></a>
+                    <a href="https://github.com/stackbyujjwal" target="_blank" class="social-btn group" title="GitHub"><i class="fa-brands fa-github group-hover:scale-110 transition-transform"></i></a>
+                    <a href="https://www.instagram.com/stackbyujjwal" target="_blank" class="social-btn group" title="Instagram"><i class="fa-brands fa-instagram group-hover:scale-110 transition-transform"></i></a>
+                    <a href="https://www.youtube.com/@stackbyujjwal" target="_blank" class="social-btn group" title="YouTube"><i class="fa-brands fa-youtube group-hover:scale-110 transition-transform"></i></a>
+                    <a href="https://t.me/stackbyujjwal" target="_blank" class="social-btn group" title="Telegram"><i class="fa-brands fa-telegram group-hover:scale-110 transition-transform"></i></a>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="py-12 px-6 border-t border-white/5 bg-black/20">
-        <div class="max-w-4xl mx-auto text-center">
-            <h3 class="text-slate-300 font-bold mb-4 uppercase tracking-widest text-xs">Privacy & Trust</h3>
-            <p class="text-slate-500 text-sm leading-relaxed italic">
-                We respect your data. VibeStream only requests permissions necessary for audio playback and storage. We do not sell any personal data to third parties. An ad-free and tracker-free experience is our top priority.
+    <footer class="py-12 bg-[#0B1120] text-center text-slate-500 border-t border-white/5 relative z-10">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-center items-center gap-6 mb-8 text-sm font-bold">
+                <a href="#home" class="hover:text-white transition">Home</a>
+                <a href="#features" class="hover:text-white transition">Features</a>
+                <a href="privacy.html" target="_blank" class="text-accentBlue hover:text-white transition">Read Full Privacy Policy</a>
+                <a href="mailto:stackbyujjwal@gmail.com" class="hover:text-white transition">Contact Support</a>
+            </div>
+            <p class="text-xs md:text-sm leading-relaxed max-w-2xl mx-auto mb-6 opacity-70">
+                Disclaimer: VibeStream is an independent project. The music content provided within the app is fetched via public APIs and search engines. We strictly do not host any copyrighted music files on our own servers.
             </p>
+            <p class="text-xs font-semibold tracking-widest uppercase opacity-80">© 2026 VibeStream | Created with Passion & Code by <span class="text-accentPurple">Ujjwal Sharma</span></p>
         </div>
-    </section>
-
-    <footer class="py-10 text-center text-slate-500 text-xs font-medium border-t border-white/5">
-        <p>© 2026 VibeStream | Created with ❤️ by <span class="text-accentBlue">Ujjwal Sharma</span></p>
     </footer>
 
-    <div id="v101" class="modal">
-        <div class="glass p-8 rounded-[32px] max-w-lg w-full relative">
-            <button onclick="closeModal('v101')" class="absolute top-6 right-6 text-slate-400 hover:text-white"><i class="fa-solid fa-xmark text-2xl"></i></button>
-            <h2 class="text-3xl font-extrabold mb-2 text-white">Version 1.0.1</h2>
-            <p class="text-accentBlue font-bold text-sm mb-6 uppercase tracking-tighter italic">LATEST UPDATE</p>
-            <div class="space-y-4 mb-8">
-                <h4 class="font-bold text-white">New Updates:</h4>
-                <ul class="text-slate-400 text-sm space-y-2">
-                    <li class="flex items-start gap-2"><i class="fa-solid fa-check text-green-500 mt-1"></i> Fixed Bluetooth earbuds media controls bug (Play/Pause/Next working perfectly).</li>
-                    <li class="flex items-start gap-2"><i class="fa-solid fa-check text-green-500 mt-1"></i> App size reduced by 15% for faster performance.</li>
-                    <li class="flex items-start gap-2"><i class="fa-solid fa-check text-green-500 mt-1"></i> Optimized background service to save battery life.</li>
+    <div id="v102" class="modal">
+        <div class="glass p-6 md:p-10 rounded-[30px] w-[95%] max-w-lg relative border border-accentBlue/30 shadow-[0_0_50px_rgba(56,189,248,0.1)]">
+            <button onclick="closeModal('v102')" class="absolute top-5 right-5 bg-white/10 w-10 h-10 rounded-full flex items-center justify-center text-slate-300 hover:text-white hover:bg-red-500 transition"><i class="fa-solid fa-xmark text-lg"></i></button>
+            <h2 class="font-extrabold text-3xl mb-2 text-white">Version 1.0.2</h2>
+            <p class="text-accentBlue font-bold text-xs mb-6 uppercase tracking-widest border-b border-white/10 pb-4">The Major Overhaul - Latest Update</p>
+            
+            <div class="mb-8">
+                <h4 class="font-bold text-white text-base mb-3"><i class="fa-solid fa-rocket text-accentBlue mr-2"></i> What's New & Improved:</h4>
+                <ul class="text-sm space-y-3 text-slate-300">
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-check-circle text-green-400 mt-0.5 text-lg"></i> <span><strong>Optimized Search Engine:</strong> Search queries are now 3x faster, providing accurate song results instantly.</span></li>
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-check-circle text-green-400 mt-0.5 text-lg"></i> <span><strong>Complete UI/UX Upgrade:</strong> Entire interface rewritten for a smoother, premium glassmorphic feel on all screens.</span></li>
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-check-circle text-green-400 mt-0.5 text-lg"></i> <span><strong>Expanded Database:</strong> Millions of new regional and international songs added to the library.</span></li>
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-check-circle text-green-400 mt-0.5 text-lg"></i> <span><strong>Curated Playlists:</strong> Automatically generated pre-built playlists based on genres, moods, and eras.</span></li>
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-check-circle text-green-400 mt-0.5 text-lg"></i> <span><strong>AI Interest Finder:</strong> Smart algorithm integrated to study your listening habits and recommend tracks.</span></li>
                 </ul>
             </div>
-            <a href="#" class="block text-center bg-white text-darkBg py-4 rounded-2xl font-bold shadow-xl hover:bg-accentBlue hover:text-white transition">Download APK v1.0.1 (24MB)</a>
+            
+            <a href="https://drive.google.com/file/d/1wvPQv65jLIgdjp8IlxJt1rqQkb87Wb6N/view?usp=sharing" target="_blank" class="block w-full text-center bg-gradient-to-r from-accentBlue to-accentPurple text-white py-4 rounded-xl font-extrabold shadow-lg hover:shadow-accentBlue/30 hover:-translate-y-1 transition-all text-lg">Download APK v1.0.2</a>
+            <p class="text-center text-[10px] text-slate-500 mt-3">* Size: Approx 60MB. Android 8.0+ Required.</p>
+        </div>
+    </div>
+
+    <div id="v101" class="modal">
+        <div class="glass p-6 md:p-10 rounded-[30px] w-[95%] max-w-lg relative border border-blue-400/30">
+            <button onclick="closeModal('v101')" class="absolute top-5 right-5 bg-white/10 w-10 h-10 rounded-full flex items-center justify-center text-slate-300 hover:text-white transition"><i class="fa-solid fa-xmark text-lg"></i></button>
+            <h2 class="font-extrabold text-3xl mb-2 text-white">Version 1.0.1</h2>
+            <p class="text-blue-400 font-bold text-xs mb-6 uppercase tracking-widest border-b border-white/10 pb-4">The Stability Patch</p>
+            
+            <div class="mb-8">
+                <h4 class="font-bold text-white text-base mb-3"><i class="fa-solid fa-bug text-blue-400 mr-2"></i> Major Bug Fixes:</h4>
+                <ul class="text-sm space-y-3 text-slate-300">
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-wrench text-blue-400 mt-0.5 text-lg"></i> <span><strong>Bluetooth Controls Fixed:</strong> Solved the issue where next/previous buttons on TWS earbuds were not responding.</span></li>
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-wrench text-blue-400 mt-0.5 text-lg"></i> <span><strong>Play & Pause Error:</strong> Fixed the notification panel UI bug where the play button state wasn't updating correctly.</span></li>
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-wrench text-blue-400 mt-0.5 text-lg"></i> <span><strong>Sudden Pause Fix:</strong> Resolved critical issue where music would randomly pause when the screen was turned off.</span></li>
+                </ul>
+            </div>
+            
+            <a href="https://drive.google.com/file/d/15p_PVa_FKwvdCrgsQcqI1abqJUTMG_bh/view?usp=sharing" target="_blank" class="block w-full text-center glass py-4 rounded-xl font-bold border border-slate-600 hover:bg-white/10 transition text-white text-lg">Download APK v1.0.1</a>
         </div>
     </div>
 
     <div id="v100" class="modal">
-        <div class="glass p-8 rounded-[32px] max-w-lg w-full relative text-slate-300">
-            <button onclick="closeModal('v100')" class="absolute top-6 right-6 text-slate-400 hover:text-white"><i class="fa-solid fa-xmark text-2xl"></i></button>
-            <h2 class="text-3xl font-extrabold mb-2 text-white">Version 1.0.0</h2>
-            <p class="text-slate-500 font-bold text-sm mb-6 uppercase tracking-tighter">INITIAL RELEASE</p>
-            <div class="space-y-4 mb-8">
-                <h4 class="font-bold text-white text-sm">Main Features:</h4>
-                <ul class="text-slate-500 text-xs space-y-2">
-                    <li>YouTube Music Integration.</li>
-                    <li>Basic 5-Band Equalizer support.</li>
-                    <li>Google Sign-in and Cloud Sync feature.</li>
-                    <li>Modern dark UI with glassmorphism effects.</li>
+        <div class="glass p-6 md:p-10 rounded-[30px] w-[95%] max-w-lg relative border border-slate-600">
+            <button onclick="closeModal('v100')" class="absolute top-5 right-5 bg-white/10 w-10 h-10 rounded-full flex items-center justify-center text-slate-300 hover:text-white transition"><i class="fa-solid fa-xmark text-lg"></i></button>
+            <h2 class="font-extrabold text-3xl mb-2 text-white opacity-80">Version 1.0.0</h2>
+            <p class="text-slate-400 font-bold text-xs mb-6 uppercase tracking-widest border-b border-white/10 pb-4">The Initial Foundation</p>
+            
+            <div class="mb-6">
+                <h4 class="font-bold text-white text-base mb-3"><i class="fa-solid fa-star text-yellow-500 mr-2"></i> Base Features Introduced:</h4>
+                <ul class="text-sm space-y-3 text-slate-400">
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-certificate text-slate-500 mt-0.5 text-lg"></i> <span><strong>High Quality Base Engine:</strong> First successful implementation of ads-free online music streaming.</span></li>
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-certificate text-slate-500 mt-0.5 text-lg"></i> <span><strong>Privacy Centric:</strong> Built from ground up to be safe, requiring zero sensitive device permissions.</span></li>
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-certificate text-slate-500 mt-0.5 text-lg"></i> <span><strong>Audio Tools:</strong> Basic integration of the 5-band equalizer and the intelligent sleep timer functionality.</span></li>
                 </ul>
             </div>
-            <p class="text-red-400 text-xs mb-4 italic">Note: This is an old version, bugs may be present.</p>
-            <a href="https://drive.google.com/file/d/1u4WJPhfCmrdZhKULXz2Cf0vOc0m729Qp/view?usp=sharing" class="block text-center glass py-4 rounded-2xl font-bold border-slate-700 hover:border-slate-500 transition text-white">Download Old APK (58MB)</a>
-        </div>
-    </div>
-
-    <div id="privacyModal" class="modal">
-        <div class="glass p-8 md:p-12 rounded-[40px] max-w-4xl w-full max-h-[90vh] overflow-y-auto relative custom-scrollbar">
-            <button onclick="closeModal('privacyModal')" class="absolute top-8 right-8 text-slate-400 hover:text-white transition">
-                <i class="fa-solid fa-circle-xmark text-3xl"></i>
-            </button>
             
-            <div class="mb-10">
-                <h2 class="text-4xl font-extrabold mb-2">Privacy Policy</h2>
-                <p class="text-accentBlue font-bold text-sm uppercase tracking-widest">Effective Date: May 2026</p>
+            <div class="bg-red-500/10 border border-red-500/20 p-4 rounded-xl mb-6">
+                <p class="text-red-400 text-xs text-center font-semibold"><i class="fa-solid fa-triangle-exclamation mr-1"></i> Warning: This is an old deprecated version. Heavy bugs, crashing issues, and UI glitches might be present. Upgrading to v1.0.2 is highly recommended.</p>
             </div>
 
-            <div class="space-y-8 text-slate-300 leading-relaxed">
-                <section>
-                    <h3 class="text-xl font-bold text-white mb-3 flex items-center gap-2">
-                        <i class="fa-solid fa-database text-accentBlue"></i> 1. Information Collection
-                    </h3>
-                    <p class="text-sm">VibeStream collects minimal information to provide a seamless music experience:</p>
-                    <ul class="list-disc ml-5 mt-2 space-y-1 text-sm">
-                        <li><strong>Account Data:</strong> If you use Cloud Sync, we collect your email address and basic profile info via Google Firebase.</li>
-                        <li><strong>Usage Data:</strong> We monitor app crashes and performance metrics using Firebase Crashlytics to fix bugs.</li>
-                    </ul>
-                </section>
-
-                <section>
-                    <h3 class="text-xl font-bold text-white mb-3 flex items-center gap-2">
-                        <i class="fa-solid fa-shield-halved text-accentPurple"></i> 2. Android Permissions
-                    </h3>
-                    <p class="text-sm">To function correctly, the app requires the following permissions:</p>
-                    <ul class="list-disc ml-5 mt-2 space-y-1 text-sm">
-                        <li><strong>Storage:</strong> To save/download MP3 files and scan local music.</li>
-                        <li><strong>Internet:</strong> To stream music and sync data with the cloud.</li>
-                        <li><strong>Bluetooth:</strong> To handle media controls via earbuds and external speakers.</li>
-                        <li><strong>Foreground Service:</strong> To keep music playing when you minimize the app.</li>
-                    </ul>
-                </section>
-
-                <section>
-                    <h3 class="text-xl font-bold text-white mb-3 flex items-center gap-2">
-                        <i class="fa-solid fa-circle-play text-accentBlue"></i> 3. Third-Party Services
-                    </h3>
-                    <p class="text-sm">VibeStream integrates with third-party providers. Please note that their privacy policies also apply:</p>
-                    <ul class="list-disc ml-5 mt-2 space-y-1 text-sm">
-                        <li><strong>YouTube Engine:</strong> For searching and streaming audio content.</li>
-                        <li><strong>Google Firebase:</strong> For user authentication, cloud database, and crash reporting.</li>
-                    </ul>
-                </section>
-
-                <section>
-                    <h3 class="text-xl font-bold text-white mb-3 flex items-center gap-2">
-                        <i class="fa-solid fa-lock text-accentPurple"></i> 4. Data Security
-                    </h3>
-                    <p class="text-sm">Your privacy is our priority. We do not sell or share your personal information with third-party advertisers. All cloud data is encrypted via Firebase's secure infrastructure.</p>
-                </section>
-
-                <section>
-                    <h3 class="text-xl font-bold text-white mb-3 flex items-center gap-2">
-                        <i class="fa-solid fa-envelope text-accentBlue"></i> 5. Contact Us
-                    </h3>
-                    <p class="text-sm">If you have any questions or want to request data deletion, please contact the developer at: 
-                        <a href="mailto:stackbyujjwal@gmail.com" class="text-accentBlue font-bold underline">stackbyujjwal@gmail.com</a>
-                    </p>
-                </section>
-            </div>
-
-            <div class="mt-12 pt-8 border-t border-white/10 text-center">
-                <button onclick="closeModal('privacyModal')" class="bg-white text-darkBg px-10 py-3 rounded-2xl font-bold hover:bg-accentBlue hover:text-white transition">I Understand</button>
-            </div>
+            <a href="https://drive.google.com/file/d/1wbkjHxckm1J4CWflHnGY5i2VD2lQrDg2/view?usp=sharing" target="_blank" class="block w-full text-center bg-slate-800 py-4 rounded-xl font-bold text-slate-400 hover:text-white hover:bg-slate-700 transition text-lg border border-slate-700">Download Old APK v1.0.0</a>
         </div>
     </div>
 
