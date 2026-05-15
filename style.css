@@ -1,44 +1,88 @@
+/* Base Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body { 
     background-color: #0F172A; 
     color: #F1F5F9; 
+    -webkit-tap-highlight-color: transparent; /* Removes blue tap highlight on mobile devices */
+    scroll-behavior: smooth;
 }
 
+/* Glassmorphism Effect */
 .glass { 
-    background: rgba(30, 41, 59, 0.7); 
-    backdrop-filter: blur(12px); 
-    border: 1px solid rgba(255, 255, 255, 0.1); 
+    background: rgba(30, 41, 59, 0.6); 
+    backdrop-filter: blur(16px); 
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.08); 
 }
 
+/* Text Gradient */
 .gradient-text { 
-    background: linear-gradient(to right, #38BDF8, #A855F7); 
+    background: linear-gradient(135deg, #38BDF8, #A855F7); 
     -webkit-background-clip: text; 
+    background-clip: text;
     -webkit-text-fill-color: transparent; 
 }
 
+/* Social Media Button Styling */
+.social-btn {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: white;
+    font-size: 1.4rem;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.social-btn:hover {
+    background: #38BDF8;
+    color: #0F172A; /* Dark icon on hover */
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 10px 20px rgba(56, 189, 248, 0.4);
+    border-color: #38BDF8;
+}
+
+/* Modal Popup Styling */
 .modal { 
     display: none; 
     position: fixed; 
     inset: 0; 
-    z-index: 100; 
-    background: rgba(0, 0, 0, 0.8); 
+    z-index: 999; 
+    background: rgba(4, 9, 20, 0.85); 
+    backdrop-filter: blur(8px);
     align-items: center; 
     justify-content: center; 
-    padding: 20px; 
 }
 
 .modal.active { 
     display: flex; 
 }
 
-/* Custom Scrollbar for Privacy Modal Content */
-.custom-scrollbar::-webkit-scrollbar {
+/* Custom Sleek Scrollbar for whole site */
+::-webkit-scrollbar {
     width: 6px;
 }
-.custom-scrollbar::-webkit-scrollbar-track {
-    background: rgba(255, 255, 255, 0.05);
-    border-radius: 10px;
+::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.02);
 }
-.custom-scrollbar::-webkit-scrollbar-thumb {
+::-webkit-scrollbar-thumb {
     background: #38BDF8;
     border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #A855F7;
+}
+
+/* Utilities */
+.extra-feature {
+    transition: all 0.5s ease;
 }
